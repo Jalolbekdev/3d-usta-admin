@@ -1,4 +1,4 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined) || "http://localhost:4000/api";
+const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined) || "https://3d-usta-bk.vercel.app/api";
 
 export const TOKEN_KEY = "3dusta_admin_token";
 
